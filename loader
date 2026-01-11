@@ -1,0 +1,6 @@
+local p = game.PlaceId;
+if p == 111530421351096 then
+    -- l
+elseif p == somearbitrarynum then
+    -- l
+end
